@@ -1,1 +1,1 @@
-Welcome to the remember-the-milky-way-app wiki!
+Welcome to the gora-app wiki!
