@@ -14,7 +14,7 @@ Gora, a Quora clone, is a website for users to ask questions about horror-themed
 ## 3. Gora Answers
 * Logged in users can post Answers to Questions
 * Logged in users can edit and delete their own Answers
-* All users can view a sampling of their most recent Answers
+* All users can view a sampling of 5 of their most recent Answers
 ## 4. Comments
 * Logged in users can post comments to Answers
 * Logged in users can edit and delete their own comments
