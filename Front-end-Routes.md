@@ -3,17 +3,23 @@ This page displays the ___ most recent Gora Questions and optionally the upvotes
 * `GET /`
 * `POST /questions/:id/upvotes`
 * `DELETE /questions/:id/upvotes`
-___________________
+
+***
+
 ## /login
 This page displays a log in form
 * `GET /login`
 * `POST /login`
-___________________
+
+***
+
 ## /signup
 This page displays a signup form
 * `GET /signup`
 * `POST /signup`
-___________________
+
+***
+
 ## /questions/:id
 This page will display the Gora question with associated answers and upvotes, as well as a navigation with login/signup buttons or logout buttons. If the logged in user owns the question, this page also displays an update and delete button. Logged in users can upvote the question and post an answer on this page. The logged in owner of the answers or comments can update or delete them.
 * `GET /questions/:id`
